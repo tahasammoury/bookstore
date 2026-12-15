@@ -1,0 +1,8 @@
+vendor/
+.env
+books.zip
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
